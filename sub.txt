@@ -1,5 +1,9 @@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyYnlzNzdwcG5hdDZ3Mnln@51.38.127.93:8080#@Alirewa-283
 vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546#@Alirewa-79
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpxSXRHOFN1ZVlRY1A=@108.181.121.170:443#@Alirewa-1512
-vless://6dfa261e-6527-47f1-b6c9-8db65d316a5d@212.87.190.1:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=yFLxBuECh-1E4orYCdWSwVsu0CFPRyiZuGhTTq3Jkgc&security=reality&sid=773766fc725cf7f2&sni=s6xnqbaju7.mail.ru&type=tcp#@Alirewa-104
 vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=edge&type=grpc&allowInsecure=0&sni=45.145.56.78#@Alirewa-192
+vless://bc912911-ebd1-4df7-85aa-8173ff03637c@82.148.230.250:443?flow=xtls-rprx-vision&fp=chrome&path=/&pbk=sgtRcZvxxrP1uoF_5nYyz4C_hTwemsil4MRR0CUljwg&security=reality&sid=34d522eb873ccc55&sni=www.apple.com&type=tcp#@Alirewa-80
+ss://YWVzLTI1Ni1nY206bEdxczk1UWtGSG8yTlY@15.204.246.111:5498#@Alirewa-187
+ss://YWVzLTI1Ni1nY206a0RXdlhZWm9UQmNHa0M0@15.204.246.108:8881#@Alirewa-188
+vless://6dfa261e-6527-47f1-b6c9-8db65d316a5d@212.87.190.1:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=yFLxBuECh-1E4orYCdWSwVsu0CFPRyiZuGhTTq3Jkgc&security=reality&sid=773766fc725cf7f2&sni=s6xnqbaju7.mail.ru&type=tcp#@Alirewa-104
+ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M@15.204.246.107:8888#@Alirewa-190
+ss://YWVzLTI1Ni1nY206Rm9PaUdsa0FBOXlQRUdQ@15.204.246.132:7307#@Alirewa-93
