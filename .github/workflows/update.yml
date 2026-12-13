@@ -1,0 +1,36 @@
+name: update-sub
+
+on:
+  schedule:
+    - cron: '0 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install xray
+        run: |
+          mkdir -p /tmp/xray
+          curl -L -o /tmp/xray/xray.zip https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip
+          cd /tmp/xray && unzip -o xray.zip && chmod +x xray
+
+      - name: Build fresh top-10 subscription (real tunnel test)
+        run: XRAY=/tmp/xray/xray python update_sub.py
+
+      - name: Commit and push sub.txt
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add sub.txt
+          git commit -m "auto update $(date -u +%FT%TZ)" || echo "no changes"
+          git push
